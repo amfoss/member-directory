@@ -343,6 +343,15 @@
     "imgPath": "/amfoss/member-directory/assets/second-years/Venkata_Rama_Krishna_Dulam.jpg"
   },
   {
+    "name": "Amith Nishel Tharakan",
+    "title": "First year",
+    "githubLink": "https://github.com/beckow",
+    "linkedinLink": "https://www.linkedin.com/in/amith-tharakan-61804535a/",
+    "instagramLink": "https://www.instagram.com/amitharakan",
+    "twitterLink": "https://x.com/AmithTharakan",
+    "imgPath": "/amfoss/member-directory/assets/first-years/AmithNishelTharakan.jpg"
+  },
+  {
     "ADD_ABOVE_HERE_TO_AVOID_MERGE_CONFLICTS": ""
   }
 ]
