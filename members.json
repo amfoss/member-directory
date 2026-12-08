@@ -324,7 +324,7 @@
     "name": "Aadith Anil",
     "title": "Second year",
     "githubLink": "https://github.com/rogueone-x",
-    "linkendinLink": "https://www.linkedin.com/in/aadith-anil-67929a3a5/",
+    "linkedinLink": "https://www.linkedin.com/in/aadith-anil-67929a3a5/",
     "imgPath": "/amfoss/member-directory/assets/second-years/Aadith_Anil.jpg"
   },
   {
@@ -334,6 +334,21 @@
   "linkedinLink": "https://www.linkedin.com/in/devang-dileep-745118363/",
   "twitterLink": "https://x.com/devang_dileep",
   "imgPath": "/amfoss/member-directory/assets/second-years/Devang_Dileep.jpg"
+  },
+  {
+  "name": "Karempudi Laasya",
+  "title": "Second year",
+  "githubLink": "https://github.com/KarempudiLaasya",
+  "linkedinLink": "https://www.linkedin.com/in/laasya-karempudi-705903399/",
+  "imgPath": "/amfoss/member-directory/assets/second-years/laasya.jpeg"
+ },
+  {
+    "name": "Venkata Rama Krishna Dulam",
+    "title": "Second year",
+    "githubLink": "https://github.com/Ru0k3",
+    "twitterLink": "https://x.com/Cry_Baby_Hero95",
+    "linkedinLink": "https://www.linkedin.com/in/venkata-rama-krishna-dulam-302637378/",
+    "imgPath": "/amfoss/member-directory/assets/second-years/Venkata_Rama_Krishna_Dulam.jpg"
   },
   {
     "ADD_ABOVE_HERE_TO_AVOID_MERGE_CONFLICTS": ""
