@@ -367,6 +367,13 @@
     "imgPath": "/amfoss/member-directory/assets/first-years/AmithNishelTharakan.jpg"
   },
   {
+    "name": "Varun Nagnath Lokare",
+    "title": "Second year",
+    "githubLink": "https://github.com/varunLokare",
+    "linkedinLink": "https://www.linkedin.com/in/varun-nagnath-lokare-a83338423/",
+    "imgPath": "/amfoss/member-directory/assets/second-years/varun.jpeg"
+  },
+  {
     "ADD_ABOVE_HERE_TO_AVOID_MERGE_CONFLICTS": ""
   }
 ]
